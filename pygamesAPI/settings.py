@@ -44,7 +44,7 @@ INSTALLED_APPS = [
 ]
 
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",
+    "https://frontend-pl1vi72vw-aldomekics-projects.vercel.app/",
 ]
 
 MIDDLEWARE = [
