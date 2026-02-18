@@ -45,7 +45,7 @@ INSTALLED_APPS = [
 ]
 
 CORS_ALLOWED_ORIGINS = [
-    "https://frontend-qbb57wu6e-aldomekics-projects.vercel.app",
+    "https://frontend-22e49081s-aldomekics-projects.vercel.app/",
 ]
 
 MIDDLEWARE = [
